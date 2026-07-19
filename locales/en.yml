@@ -1,0 +1,8 @@
+en:
+  js:
+    redhawks_schedule:
+      title: "Upcoming Games"
+      full_schedule: "See full schedule"
+      tba: "TBA"
+      home_prefix: "vs"
+      away_prefix: "at"
