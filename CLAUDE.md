@@ -43,8 +43,10 @@ user. This shipped once and was caught only in final review.
 
 ## Rendering
 
-The component renders into the **`after-sidebar-sections`** plugin outlet via
-`api.renderInOutlet`. `api.addSidebarSection` is not usable here: it is
+The component renders into the **`before-sidebar-sections`** plugin outlet via
+`api.renderInOutlet`, which places the block above the nav sections — first in
+the sidebar. Its sibling `after-sidebar-sections` puts it last instead.
+`api.addSidebarSection` is not usable here: it is
 link-based, one line of text per link, and cannot express the two-line row.
 
 **When there is no data, render nothing** — no error text, no empty container,
