@@ -1,8 +1,8 @@
 en:
-  js:
-    redhawks_schedule:
-      title: "Upcoming Games"
-      full_schedule: "See full schedule"
-      tba: "TBA"
-      home_prefix: "vs"
-      away_prefix: "at"
+  theme_metadata:
+    description: "Shows upcoming Miami University Athletics events in the sidebar."
+  title: "Upcoming Games"
+  full_schedule: "See full schedule"
+  tba: "TBA"
+  home_prefix: "vs"
+  away_prefix: "at"

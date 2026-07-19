@@ -2,6 +2,7 @@ import Component from "@glimmer/component";
 import { tracked } from "@glimmer/tracking";
 import { on } from "@ember/modifier";
 import { i18n } from "discourse-i18n";
+import { themePrefix } from "virtual:theme";
 import { fetchSchedule } from "../lib/schedule-data";
 import { formatWhen, prefixFor, sportLabel } from "../lib/format-event";
 
@@ -42,7 +43,7 @@ export default class UpcomingGames extends Component {
   <template>
     {{#if this.hasEvents}}
       <div class="mht-schedule">
-        <h3 class="mht-schedule__title">{{i18n "redhawks_schedule.title"}}</h3>
+        <h3 class="mht-schedule__title">{{i18n (themePrefix "title")}}</h3>
 
         <ul class="mht-schedule__list">
           {{#each this.events as |event|}}
@@ -87,7 +88,7 @@ export default class UpcomingGames extends Component {
           target="_blank"
           rel="noopener noreferrer"
         >
-          {{i18n "redhawks_schedule.full_schedule"}}
+          {{i18n (themePrefix "full_schedule")}}
         </a>
       </div>
     {{/if}}

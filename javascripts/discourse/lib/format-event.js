@@ -1,4 +1,5 @@
 import { i18n } from "discourse-i18n";
+import { themePrefix } from "virtual:theme";
 
 // Sidebar rows are roughly 200px wide, so long sport names must be shortened
 // or they wrap. This map is not exhaustive on purpose: the July feed contains
@@ -24,8 +25,8 @@ export function sportLabel(sport) {
 
 export function prefixFor(event) {
   return event.home_away === "away"
-    ? i18n("redhawks_schedule.away_prefix")
-    : i18n("redhawks_schedule.home_prefix");
+    ? i18n(themePrefix("away_prefix"))
+    : i18n(themePrefix("home_prefix"));
 }
 
 // Formats the calendar date carried in an ISO string WITHOUT converting it.
@@ -58,7 +59,7 @@ export function formatWhen(event) {
     if (multiDay) {
       return `${start}–${calendarDate(event.end_utc)}`;
     }
-    return `${start}, ${i18n("redhawks_schedule.tba")}`;
+    return `${start}, ${i18n(themePrefix("tba"))}`;
   }
 
   const start = new Date(event.start_utc);
