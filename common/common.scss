@@ -1,0 +1,75 @@
+.mht-schedule {
+  padding: 0.5em 1em 1em;
+
+  &__title {
+    font-size: $font-down-1;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--primary-medium);
+    margin-bottom: 0.5em;
+  }
+
+  &__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__item + &__item {
+    margin-top: 0.6em;
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    color: var(--primary);
+
+    &:hover {
+      background: var(--primary-low);
+      color: var(--primary);
+    }
+  }
+
+  &__logo {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    flex: 0 0 auto;
+  }
+
+  &__detail {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  &__matchup {
+    font-size: $font-down-1;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  &__prefix {
+    color: var(--tertiary);
+    font-weight: 700;
+  }
+
+  &__meta {
+    font-size: $font-down-2;
+    color: var(--primary-medium);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  &__all {
+    display: inline-block;
+    margin-top: 0.75em;
+    font-size: $font-down-2;
+    color: var(--tertiary);
+  }
+}
